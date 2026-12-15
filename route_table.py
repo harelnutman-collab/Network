@@ -36,13 +36,13 @@ while True:
     ip = input("enter ip: ")
     if check_legal_ip(ip):
         raw = len(lines) - 1 # the pointer to the list start every time from the bottom
-        parts = ip.split(".")
-        one = int(parts[0])
-        two = int(parts[1])
-        three = int(parts[2])
-        four = int(parts[3])
+        parts_ip = ip.split(".")
+        one_ip = int(parts_ip[0])
+        two_ip = int(parts_ip[1])
+        three_ip = int(parts_ip[2])
+        four_ip = int(parts_ip[3])
         while raw >= 0:
-            if one & int(lines[raw].split()[1].split(".")[0]) == int(lines[raw].split()[0].split(".")[0]) and two & int(lines[raw].split()[1].split(".")[1]) == int(lines[raw].split()[0].split(".")[1]) and three & int(lines[raw].split()[1].split(".")[2]) == int(lines[raw].split()[0].split(".")[2]) and four & int(lines[raw].split()[1].split(".")[3]) == int(lines[raw].split()[0].split(".")[3]):
+            if one_ip & int(lines[raw].split()[1].split(".")[0]) == int(lines[raw].split()[0].split(".")[0]) and two_ip & int(lines[raw].split()[1].split(".")[1]) == int(lines[raw].split()[0].split(".")[1]) and three_ip & int(lines[raw].split()[1].split(".")[2]) == int(lines[raw].split()[0].split(".")[2]) and four_ip & int(lines[raw].split()[1].split(".")[3]) == int(lines[raw].split()[0].split(".")[3]):
                 print(lines[raw].split()[2]) #print the interface
                 break
             else:
